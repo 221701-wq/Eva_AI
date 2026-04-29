@@ -1,0 +1,33 @@
+# Eva AI - Dependencies
+# Core Audio
+sounddevice>=0.4.6
+numpy>=1.24.0
+vosk>=0.3.45
+faster-whisper>=0.10.0
+scipy>=1.11.0
+
+# Text-to-Speech
+pyttsx3>=2.90
+
+# LLM (local)
+llama-cpp-python>=0.2.0
+
+# HuggingFace
+huggingface-hub>=0.20.0
+
+# API clients
+requests>=2.31.0
+openai>=1.10.0
+
+# Browser automation
+selenium>=4.15.0
+webdriver-manager>=4.0.0
+
+# System utilities
+psutil>=5.9.0
+colorama>=0.4.6
+python-dotenv>=1.0.0
+schedule>=1.2.0
+
+# Windows extras
+pyperclip>=1.8.2
